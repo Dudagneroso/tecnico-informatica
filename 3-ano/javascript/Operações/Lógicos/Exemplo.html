@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Operadores Lógicos</title>
+</head>
+<body>
+	<h1>Operadores Lógicos</h1>
+	<hr>
+	<p>Servem para estabelecer comparações lógicas entre diferentes expresssões aritméticas ou relacionais</p>
+	<script>
+		var x = 6, y = 3, resultado;
+		//Operador Lógico E (&&): o resultado será verdadeiro (TRUE) se e somente se as duas expressões forem verdadeiras simultâneamente.
+		resultado = (x < 10 && y > 1);
+
+		//Operador Lógico OU (||): o resultado será verdadeiro (TRUE) se uma ou as duas expressões for verdadeira.
+		resultado = (x < 10 || y > 1);
+
+		//Inversor (!): ou NOT, inverte o valor lógico de uma expressão lógica
+		resultado = !(x < 10 || y > 1);
+		document.write(resultado);
+	</script>
+</body>
+</html>

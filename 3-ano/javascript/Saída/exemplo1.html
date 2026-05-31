@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>Saída: innerHTML</title>
+</head>
+
+<body>
+<h1>Saída: innerHTML</h1>
+<hr>
+<!-- Isto é um comentário em HTML -->
+<p>Isto é um parágrafo.</p>
+<p id="demo"></p>
+<script type="text/javascript">
+	//Isto é um comentário de uma linha.
+	/*
+	Isto é um
+	comentário
+	de múltiplas limhas.
+	Os comentários podem ser usados para:
+	-explicar o código e torná-lo mais legível;
+	-para impedir a execução ao testar um código alternativo.
+	*/
+	/*
+	O document.getElementById(Id) é usado para acessar um elemento HTML que receberá a saída de texto.
+	A propriedade innerHTML define o conteúdo (texto).
+	*/
+	document.getElementById("demo").innerHTML = 5
+</script>
+</body>
+
+</html>

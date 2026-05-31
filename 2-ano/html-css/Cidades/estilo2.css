@@ -1,0 +1,117 @@
+body {
+background-image: url(londres.jpg);
+			background-repeat: scroll;
+			background-size: 100%;
+			}
+header {
+
+ 
+
+background-color:black;
+
+color:white;
+
+text-align:center;
+
+width:100%;
+
+padding-top:10px;
+
+padding-right:10px;
+
+padding-bottom:10px;
+
+padding-left:10px; /*total de largura = width+padding-left+padding-right = 1310+10+10 = 1330px*/
+
+ 
+
+}
+
+h1 {
+	color: white;
+	font-size: 40px;
+	}
+
+	p {
+		color: white;
+		font-size: 20px;
+	}
+	
+nav {
+
+background-color:#eeeeee;
+
+height:430px;
+
+width:150px;
+
+float:left;
+
+line-height:40px;
+
+padding-top:10px;
+
+padding-right:10px;
+
+padding-bottom:10px;
+
+padding-left:10px;
+
+}/*170px*/
+
+ 
+
+ 
+
+nav li{list-style-type:none;
+
+font-size:30px;
+
+ 
+
+}
+
+section {
+
+width:1140px;
+
+float:left;
+
+height:350px;
+
+padding-top:10px;
+
+padding-right:10px;
+
+padding-bottom:10px;
+
+padding-left:10px;
+
+}/*1160px*/
+
+/*1160+170=1330*/
+
+footer {
+
+background-color:black;
+
+color:white;
+
+text-align:center;
+
+width:100%;
+
+padding-top:0px;
+
+padding-right:0px;
+
+padding-bottom:10px;
+
+padding-left:0px;
+
+clear:both;
+
+background-repeat: scroll;
+}
+
+}

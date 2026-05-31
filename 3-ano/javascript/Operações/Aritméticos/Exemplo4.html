@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Operadores Aritméticos - Incremento e Decremento</title>
+</head>
+<body>
+	<h1>Operadores Aritméticos - Incremento e Decremento</h1>
+	<hr>
+	<script>
+		var x = 5;
+		//Incremento
+		x++;//x = x + 1; adiciona 1 à variável
+		//Decremento
+		x--;//x = x - 1; subtrai 1 da variável
+
+		//Incremento (Pré-Fixado): adiciona 1 à variável x ANTES de executar a operação
+		var y;
+		x = 5;
+		y = ++x + 3;
+
+		//Incremento (Pós-Fixado): adiciona 1 à variável x DEPOIS de executar a operação
+		x = 5;
+		y = x++ + 3;
+		y = x++ + 3;
+		y = x++ + 3;
+		y = x++ + 3;
+
+		//Decremento (Pré-Fixado): subtrai 1 à variável x ANTES de executar a operação
+		var y;
+		x = 5;
+		y = --x + 3;
+
+		//Decremento (Pós-Fixado): subtrai 1 à variável x DEPOIS de executar a operação
+		x = 5;
+		y = x-- + 3;
+		y = x-- + 3;
+		y = x-- + 3;
+		y = x-- + 3;
+		document.write("x = "+x+" y = " + y);
+	</script>
+</body>
+</html>

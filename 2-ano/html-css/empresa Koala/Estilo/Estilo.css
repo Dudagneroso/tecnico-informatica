@@ -1,0 +1,99 @@
+#body {
+	background-image: url(Imagens/fundo.jpg);
+	background-repeat: scroll;
+	background-size: 100%;
+}
+	
+#menu ul {
+
+padding:0px;
+
+background-color: black;
+
+list-style:none;
+
+margin-bottom:40px;
+
+}
+
+h1{
+	font-family: Old English Text MT;
+	color:black;
+	text-align:center;
+}
+
+#menu ul li {
+
+display: inline-block; /*alinha o conteúdo*/
+
+ 
+
+}
+
+ 
+
+#menu ul li a {
+
+padding: 5px 20px 5px 20px;
+
+display: inline-block;
+
+color: white;
+
+font-size:30px;
+
+text-decoration: none;
+
+font-family: Old English Text MT;
+
+}
+
+ 
+
+#menu ul li a:hover {/*muda o estilo quando passamos o mouse sobre o link*/
+
+background-color:#FFC0CB	;
+
+color: #6D6D6D;
+
+ 
+
+}
+
+ 
+
+#principal{
+
+padding:40px;
+
+width:900px;
+
+margin:auto;
+
+background-color: #EEE8AA;
+
+ 
+
+}
+
+ 
+
+#principal p{
+
+text-align:justify;
+
+font-family:Arial Black;
+
+font-size:20px;
+
+}
+
+#principal img{
+
+height:700px;
+
+width:800px;
+
+padding-left:40px;
+
+}

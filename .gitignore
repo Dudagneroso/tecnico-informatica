@@ -1,0 +1,27 @@
+# Executáveis compilados
+*.exe
+
+# Arquivos compactados
+*.zip
+*.rar
+
+# Documentos e PDFs
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.xlsx
+
+# Arquivos de backup
+*.bak
+
+# Banco de dados Access
+*.accdb
+
+# Imagens soltas (não parte de projetos web)
+fausto.png
+index.txt
+
+# Sistema
+Thumbs.db
+.DS_Store
